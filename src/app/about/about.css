@@ -1,12 +1,23 @@
-.img-card{
-    margin-top: 50px;
+.card img {
+    height: 400px;
+    object-fit: cover;
 }
 
-.img{
-    height:300px;
-    border-radius: 25px;
+.card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
 }
 
-.para{
-    margin-top: 50px;
+.card:hover {
+    transform: scale(1.03);
+}
+
+h2 {
+    font-size: 2.3rem;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.8;
 }
